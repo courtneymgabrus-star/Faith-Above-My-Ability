@@ -19,7 +19,7 @@ Deploys as a static site. `public/_redirects` (Netlify) and `vercel.json` send e
 - `src/pages/` – Home, About, Programs, Supply Closet, Community, Donate
 
 ## Still to confirm with Jessica (marked `CHECK` in content.ts)
-- Donate link (old 2019 PayPal.me) and the Facebook URL in the footer (currently `#`)
+- Donate link (old 2019 PayPal.me)
 - Feed captions (her quotes, not the real post captions), story-card captions, MD FAQ answers, the DM chat questions, Supply Closet steps
 - Permission from reviewers to show their names
 - Whether Act 69 is now fully in effect

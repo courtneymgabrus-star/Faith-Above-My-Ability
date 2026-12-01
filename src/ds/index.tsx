@@ -285,8 +285,7 @@ export function SiteFooter() {
           </p>
           <div style={{ display: "flex", gap: 12 }}>
             <IconButton icon="instagram" label="Instagram" href="https://instagram.com/faithabovemyability" />
-            {/* TODO: the design has no Facebook URL yet. */}
-            <IconButton icon="facebook" label="Facebook" href="#" />
+            <IconButton icon="facebook" label="Facebook" href="https://www.facebook.com/faithabovemyability" />
             <IconButton icon="mail" label="Email" href="mailto:faithaboveability@gmail.com" />
           </div>
           <a href={facebookShareUrl(pathname)} onClick={openFacebookShare(pathname)} className="share-pill">
