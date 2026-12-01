@@ -3,6 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { Button, Icon, Tag } from "../ds";
 import { HIGHLIGHTS, PHRASES, POSTS } from "../data/content";
 import { asset, hrefFor } from "../nav";
+import { facebookShareUrl, openFacebookShare } from "../share";
 
 /* ---------------- Shared site state ---------------- */
 export type A11y = { size: number; calm: boolean; simple: boolean };
@@ -67,7 +68,10 @@ export function FeedGrid() {
                 <Icon name="heart" fill={likes[i] ? "currentColor" : "none"} />
               </button>
               <Icon name="message-circle" />
-              <Icon name="send" />
+              <a href={facebookShareUrl("/")} onClick={openFacebookShare("/")} className="like-btn" aria-label="Share on Facebook"
+                style={{ padding: 12, margin: -12, color: "var(--pink-700)", display: "flex" }}>
+                <Icon name="send" />
+              </a>
             </div>
             <p style={{ margin: 0, fontSize: 17, lineHeight: "25px" }}><strong style={{ fontFamily: "var(--font-display)" }}>faithabovemyability</strong> {post.caption}</p>
           </div>

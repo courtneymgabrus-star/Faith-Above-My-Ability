@@ -2,6 +2,7 @@ import { Badge, BrushHighlight, Button, PhotoFrame, PullQuote } from "../ds";
 import { Notebook, Wave } from "../components/deco";
 import { DONATE_URL } from "../data/content";
 import { hrefFor } from "../nav";
+import { facebookShareUrl, openFacebookShare } from "../share";
 
 export default function Donate() {
   return (
@@ -16,6 +17,7 @@ export default function Donate() {
             <div className="row-wrap">
               <Button variant="donate" href={DONATE_URL}>Give today</Button>
               <Button variant="secondary" to={hrefFor("Supply Closet")}>Give equipment</Button>
+              <Button variant="ghost" icon="facebook" href={facebookShareUrl("/donate")} onClick={openFacebookShare("/donate")}>Share on Facebook</Button>
             </div>
           </div>
           <div style={{ position: "relative", width: "100%", maxWidth: 440, justifySelf: "center" }}>

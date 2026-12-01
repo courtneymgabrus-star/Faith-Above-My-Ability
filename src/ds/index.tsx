@@ -5,13 +5,14 @@
  * react-router links in the header and footer.
  */
 import { useState, type CSSProperties, type MouseEventHandler, type ReactNode } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import {
   Accessibility, Apple, ArrowRight, ArrowUpRight, BookOpen, ChevronDown, ChevronUp, Clapperboard,
   Facebook, GraduationCap, Heart, Instagram, Mail, MessageCircle, Pencil, PencilLine, Ruler, Send,
   Star, Sun, Users, X, type LucideIcon,
 } from "lucide-react";
 import { asset, hrefFor } from "../nav";
+import { facebookShareUrl, openFacebookShare } from "../share";
 
 /* ---------------- Icon ---------------- */
 const ICONS: Record<string, LucideIcon> = {
@@ -267,6 +268,7 @@ export function SiteHeader({ current, links }: { current: string; links: string[
 }
 
 export function SiteFooter() {
+  const { pathname } = useLocation();
   const col = (h: string, items: string[]) => (
     <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
       <h2 style={{ fontFamily: "var(--font-label)", fontWeight: 300, fontSize: 16, letterSpacing: ".12em", textTransform: "uppercase", color: "var(--pink-200)", margin: 0 }}>{h}</h2>
@@ -287,6 +289,9 @@ export function SiteFooter() {
             <IconButton icon="facebook" label="Facebook" href="#" />
             <IconButton icon="mail" label="Email" href="mailto:faithaboveability@gmail.com" />
           </div>
+          <a href={facebookShareUrl(pathname)} onClick={openFacebookShare(pathname)} className="share-pill">
+            <Icon name="facebook" size={20} />Share this page on Facebook
+          </a>
         </div>
         {col("Explore", ["About", "Programs", "Supply Closet", "From Jess", "Community"])}
         {col("Get involved", ["Donate", "Contact", "Book a training", "Join a community group"])}

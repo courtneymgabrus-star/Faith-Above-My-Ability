@@ -91,3 +91,11 @@ img { max-width: 100%; }
   .site-footer-grid { grid-template-columns: 1fr 1fr !important; gap: 32px !important; }
   .site-footer-grid > :first-child { grid-column: 1 / -1; }
 }
+
+/* Footer "Share this page on Facebook" pill (on the berry footer) */
+.share-pill {
+  align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px;
+  border-radius: var(--radius-pill); border: 2px solid var(--pink-200); color: var(--white); text-decoration: none;
+  font-family: var(--font-display); font-weight: 700; font-size: 16px; transition: background 150ms var(--ease-soft);
+}
+.share-pill:hover { background: rgba(255, 255, 255, .12); color: var(--white); }
