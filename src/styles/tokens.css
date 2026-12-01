@@ -1,0 +1,69 @@
+/* Design tokens — copied from the Faith Above My Ability design system (tokens/*.css). */
+@font-face{font-family:"Atkinson Hyperlegible";font-style:italic;font-weight:400;font-display:swap;src:url("./fonts/AtkinsonHyperlegible-400i.woff2") format("woff2");}
+@font-face{font-family:"Atkinson Hyperlegible";font-style:normal;font-weight:400;font-display:swap;src:url("./fonts/AtkinsonHyperlegible-400.woff2") format("woff2");}
+@font-face{font-family:"Atkinson Hyperlegible";font-style:normal;font-weight:700;font-display:swap;src:url("./fonts/AtkinsonHyperlegible-700.woff2") format("woff2");}
+@font-face{font-family:"Kaushan Script";font-style:normal;font-weight:400;font-display:swap;src:url("./fonts/KaushanScript-400.woff2") format("woff2");}
+@font-face{font-family:"Oswald";font-style:normal;font-weight:300;font-display:swap;src:url("./fonts/Oswald-300.woff2") format("woff2");}
+@font-face{font-family:"Oswald";font-style:normal;font-weight:400;font-display:swap;src:url("./fonts/Oswald-400.woff2") format("woff2");}
+@font-face{font-family:"Raleway";font-style:normal;font-weight:300;font-display:swap;src:url("./fonts/Raleway-300.woff2") format("woff2");}
+@font-face{font-family:"Raleway";font-style:normal;font-weight:400;font-display:swap;src:url("./fonts/Raleway-400.woff2") format("woff2");}
+@font-face{font-family:"Raleway";font-style:normal;font-weight:600;font-display:swap;src:url("./fonts/Raleway-600.woff2") format("woff2");}
+@font-face{font-family:"Raleway";font-style:normal;font-weight:700;font-display:swap;src:url("./fonts/Raleway-700.woff2") format("woff2");}
+@font-face{font-family:"Waterfall";font-style:normal;font-weight:400;font-display:swap;src:url("./fonts/Waterfall-400.woff2") format("woff2");}
+:root{
+--surface:#FFF7FB;--surface-raised:#FFFFFF;
+--ink:#1F2A28;--ink-muted:#56625F;
+--pink-100:#FCE8F2;--pink-200:#F7C9DF;--pink-400:#DC90C0;--pink-500:#E46AA9;--pink-700:#A3376F;--berry-900:#5E1A40;
+--teal-100:#DDF1F2;--teal-500:#5FB9BF;--teal-700:#1D6B71;
+--forest-800:#285024;--peach-200:#F2D3C6;
+--line:#F0DCE7;--line-strong:#8A7C84;--error:#B3261E;--white:#FFFFFF;
+/* semantic */
+--bg-page:var(--surface);--bg-band:var(--pink-100);--bg-band-cool:var(--teal-100);--bg-dark:var(--berry-900);
+--surface-card:var(--surface-raised);--surface-shape:var(--pink-200);
+--text-body:var(--ink);--text-muted:var(--ink-muted);--text-heading:var(--ink);--text-heading-pink:var(--pink-700);
+--text-on-dark:var(--white);--text-on-dark-accent:var(--pink-200);--text-on-action:var(--white);
+--action-primary:var(--pink-700);--action-primary-hover:var(--berry-900);--action-secondary:var(--teal-700);
+--link:var(--pink-700);--link-hover:var(--berry-900);
+--focus-ring:var(--teal-700);--border-field:var(--line-strong);--border-hairline:var(--line);
+--accent-heart:var(--pink-500);--accent-brush:var(--pink-400);--accent-leaf:var(--forest-800);
+}
+:root{
+--font-display:"Raleway",system-ui,sans-serif;
+--font-body:"Atkinson Hyperlegible",system-ui,sans-serif;
+--font-script:"Kaushan Script",cursive;
+--font-signature:"Waterfall",cursive;
+--font-label:"Oswald","Arial Narrow",sans-serif;
+--type-hero-size:56px;--type-hero-lh:62px;--type-hero-weight:700;
+--type-h1-size:40px;--type-h1-lh:48px;--type-h1-weight:700;
+--type-h2-size:30px;--type-h2-lh:38px;--type-h2-weight:700;
+--type-h3-size:22px;--type-h3-lh:30px;--type-h3-weight:600;
+--type-nav-size:18px;--type-nav-lh:24px;--type-nav-weight:600;
+--type-button-size:18px;--type-button-lh:24px;--type-button-weight:700;
+--type-lead-size:20px;--type-lead-lh:30px;
+--type-body-size:18px;--type-body-lh:28px;
+--type-small-size:15px;--type-small-lh:22px;
+--type-script-size:36px;--type-script-lh:40px;
+--type-signature-size:48px;--type-signature-lh:56px;
+--type-eyebrow-size:16px;--type-eyebrow-lh:20px;--type-eyebrow-weight:300;--type-eyebrow-tracking:0.12em;
+--measure:68ch;
+}
+:root{
+--space-2:8px;--space-4:16px;--space-6:24px;--space-12:48px;--space-24:96px;
+--radius-sm:8px;--radius-lg:24px;--radius-pill:999px;
+--shadow-card:0 8px 24px rgba(163,55,111,0.10);
+--focus-outline:3px solid var(--teal-700);--focus-offset:2px;
+--control-min-height:48px;
+--content-max:1200px;
+--ease-soft:cubic-bezier(.3,.7,.4,1);/* @kind other */
+--dur-fast:150ms;/* @kind other */
+--dur-base:250ms;/* @kind other */
+}
+
+html{background:var(--bg-page);color:var(--text-body);font-family:var(--font-body);font-size:var(--type-body-size);line-height:var(--type-body-lh);-webkit-font-smoothing:antialiased}
+body{margin:0}
+h1,h2,h3,h4{font-family:var(--font-display);font-variant-numeric:lining-nums;color:var(--text-heading);margin:0;text-wrap:balance}
+p{text-wrap:pretty}
+a{color:var(--link);text-underline-offset:3px}
+a:hover{color:var(--link-hover)}
+:focus-visible{outline:var(--focus-outline);outline-offset:var(--focus-offset)}
+.fama-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
